@@ -1,0 +1,21 @@
+{
+    "name": "denkanoid/jwt-php",
+    "description": "Simple JWT Library for PHP",
+    "type": "library",
+    "require": {
+        "php": "^8.2"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Denkanoid\\JwtPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "denkanoid",
+            "email": "denkanoid@proton.me"
+        }
+    ],
+    "minimum-stability": "stable"
+}

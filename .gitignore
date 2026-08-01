@@ -1,0 +1,17 @@
+# IDE
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Dependencies
+/vendor
+
+# Confidential
+/auth.json
+*.env
+*.pem
+
+# Exceptions
+!*.example
